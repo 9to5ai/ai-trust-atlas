@@ -1,0 +1,237 @@
+[
+  {
+    "id": "eu-fria-draft-template-20261123",
+    "title": "EU draft fundamental-rights assessment template: feedback and voluntary testing",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act",
+    "discovered": "2026-11-23",
+    "eventKey": "ec-art27-fria-draft-template-20261116",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete official 16 November notice and legal notice; downloaded draft template/explanatory notice not reviewed.",
+    "publicationDate": "2026-11-16",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-23",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "European Commission is responsible for the Article27 template consultation notice, not proof that the attachment is final.",
+      "relevance": "The scoped rights-assessment preparation directly concerns Board, Executive, Regulator and Assurance audiences.",
+      "impact": "Two distinct upcoming dates change preparation and voluntary participation choices.",
+      "contribution": "New draft tool and testing opportunity, distinct from existing AI Act duties."
+    },
+    "relevantBindingChange": false,
+    "decision": "development-only",
+    "reason": "Propose one development card: testing interest by 4 December 2026; feedback by 15 January 2027. Participation voluntary. No new requirement or immediate universal FRIA duty.",
+    "linkedSourceIds": [
+      "eu-ai-act"
+    ],
+    "evidenceUrls": [
+      "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act",
+      "https://digital-strategy.ec.europa.eu/en/pages/legal-notice"
+    ],
+    "rightsScope": "EU own text CC BY 4.0: attribute European Commission/title/link and identify original Atlas paraphrase. Exclude Getty photograph, logos and third-party content.",
+    "publicationApproval": "pending; proposal only",
+    "weightedAttentionScore": 90.0,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "ico-agentic-closed-20261123",
+    "title": "ICO agentic call for evidence closed 20 November",
+    "url": "https://citizen-space.ico.org.uk/regulatory-risk/agentic-ai-call-for-evidence/",
+    "discovered": "2026-11-23",
+    "eventKey": "ico-agentic-call-for-evidence-20261008",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete public consultation overview/closed badge and ICO re-use policy; questionnaire, responses and draft guidance not substantively reviewed.",
+    "publicationDate": "2026-10-08",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-23",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 3,
+      "impact": 2,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "ICO official consultation page explicitly records opening and closure.",
+      "relevance": "Direct agentic privacy context, with a narrower audience than a cross-sector governance change.",
+      "impact": "Corrects a pending open-status proposal; no new operational or legal requirement.",
+      "contribution": "Useful status clarification that supersedes the same event rather than duplicating it."
+    },
+    "relevantBindingChange": false,
+    "decision": "development-only",
+    "reason": "Replace the pending open-consultation proposal with closed 20 November status; retain draft status and 8 October opening date. Final guidance unconfirmed.",
+    "linkedSourceIds": [
+      "uk-ico-ai-guidance"
+    ],
+    "evidenceUrls": [
+      "https://citizen-space.ico.org.uk/regulatory-risk/agentic-ai-call-for-evidence/",
+      "https://cy.ico.org.uk/global/copyright-and-re-use-of-materials/"
+    ],
+    "rightsScope": "ICO own text OGL v3.0 with attribution. Original Atlas status summary/questions; no survey text, third-party Citizen Space material, photographs or logos.",
+    "publicationApproval": "pending; proposal only",
+    "supersedesId": "ico-agentic-consultation-verified-20261109",
+    "weightedAttentionScore": 72.5,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "nist-tevv-window-closed-20261123",
+    "title": "NIST TEVV-Athlon input window closed; framework remains draft",
+    "url": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
+    "discovered": "2026-11-23",
+    "eventKey": "nist-tevv-athlon-initial-draft-20260807-status",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete official public overview, abstract, request for input and dates only; full draft methods not reviewed.",
+    "publicationDate": "2026-08-07",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-23",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 3,
+      "impact": 2,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "NIST official overview establishes its own initial-draft and input-window dates.",
+      "relevance": "Direct value for specialist evaluation and assurance discussions.",
+      "impact": "Improves the accuracy of the existing draft reference and consultation window.",
+      "contribution": "Clarifies status; does not establish a final framework or new method release."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Correct consultation status to closed-consultation and state that the 6 October input deadline has passed. Preserve initial public draft, 7 August publication, original prompts and mappings; successor not confirmed on reviewed overview.",
+    "linkedSourceIds": [
+      "nist-tevv-athlon"
+    ],
+    "evidenceUrls": [
+      "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems"
+    ],
+    "rightsScope": "Public factual metadata and original Atlas paraphrase/questions only; no images, logos, third-party text or full report reproduction.",
+    "publicationApproval": "pending; proposal only",
+    "weightedAttentionScore": 72.5,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "uk-agentic-resilience-scope-20261123",
+    "title": "UK agentic resilience factsheet: verify legislative stage before admission",
+    "url": "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures",
+    "discovered": "2026-11-23",
+    "eventKey": "uk-agentic-resilience-measures-factsheet-20261103",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Full official factsheet updated 3 November read; current Parliamentary stage and secondary legislation not reviewed.",
+    "publicationDate": null,
+    "dateBasis": "Only official update 3 November 2026 established; original publication day unknown.",
+    "reviewed": "2026-11-23",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": false,
+      "rights": true,
+      "scopeAndStatus": false
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 3,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "Official government factsheet is primary evidence of the stated proposed measures.",
+      "relevance": "Direct but jurisdiction- and sector-limited relevance to essential/digital-service resilience.",
+      "impact": "Could change incident design choices once current legislative status is verified.",
+      "contribution": "Specific proposed loss-of-control measures; admission deferred pending operative-status checks."
+    },
+    "relevantBindingChange": false,
+    "decision": "defer",
+    "reason": "Defer current-duty claims until current Bill stage and any secondary legislation are checked. Factsheet describes delegated powers, future consultation and affirmative procedure; no universal AI duty.",
+    "linkedSourceIds": [
+      "uk-ai-white-paper"
+    ],
+    "evidenceUrls": [
+      "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures"
+    ],
+    "rightsScope": "Crown text OGL v3.0; no imagery or hypothetical-incident admission.",
+    "publicationApproval": "pending; proposal only",
+    "weightedAttentionScore": 82.5,
+    "nextAction": "Verify Parliament Bill status and any made secondary legislation, original publication precision, and covered essential/digital services before proposing a dated development.",
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "ecb-ai-stability-november-20261123",
+    "title": "ECB November financial-stability AI analysis: finish methods and rights review",
+    "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html",
+    "discovered": "2026-11-23",
+    "eventKey": "ecb-fsr-ai-financial-stability-202611",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Introduction, sections 2/3 and 4.1 selected text only; cross-population comparability limitations observed.",
+    "publicationDate": null,
+    "dateBasis": "November 2026 publication series/month established; exact article day unknown.",
+    "reviewed": "2026-11-23",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": false,
+      "rights": false,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 3,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "Original ECB financial-stability analysis; selected evidence is research, not a new binding rule.",
+      "relevance": "Direct financial-sector dependency and systemic-risk relevance across Atlas roles.",
+      "impact": "Could improve dependency and scenario assessments after full methods review.",
+      "contribution": "Distinct AI adoption/dependency analysis, with survey comparability limits not yet fully assessed."
+    },
+    "relevantBindingChange": false,
+    "decision": "defer",
+    "reason": "Defer: selected sections support dependency and systemic-risk questions, but publication day, complete methods/conclusions and rights not yet verified. Do not repeat survey or concentration figures.",
+    "linkedSourceIds": [
+      "fsb-ai-stability"
+    ],
+    "evidenceUrls": [
+      "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html"
+    ],
+    "rightsScope": "Public factual metadata and original Atlas paraphrase/questions only; no images, logos, third-party text or full report reproduction.",
+    "publicationApproval": "pending; proposal only",
+    "weightedAttentionScore": 82.5,
+    "nextAction": "Read complete article and methods, confirm publication day and reuse terms, separate institution survey evidence from general claims.",
+    "recordFinalizedOn": "2026-11-25"
+  }
+]

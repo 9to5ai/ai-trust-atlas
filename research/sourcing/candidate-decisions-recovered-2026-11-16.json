@@ -1,0 +1,298 @@
+[
+  {
+    "id": "far-reporting-final-20261116",
+    "title": "FAR reporting simplification commenced 13 November; core accountability unchanged",
+    "url": "https://www.legislation.gov.au/F2026L01491/asmade/text",
+    "discovered": "2026-11-16",
+    "eventKey": "far-simplification-operative-status-20261102",
+    "sourceType": "regulatory-guidance",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Full four-page amending rules, registration and commencement clause; official APRA/ASIC release; RG279 selected section 4.2.2 and cover/licence, not full guidance.",
+    "publicationDate": "2026-11-12",
+    "dateBasis": "Made 9 November; registered 12 November; section 2 commences day after registration, 13 November 2026. Register effective metadata is not substituted for operative clause.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "full-text",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 4,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "Federal Register operative amendment and APRA/ASIC final release establish the narrow commenced change.",
+      "relevance": "Direct Australian financial-accountability relevance across priority roles.",
+      "impact": "Commenced reporting simplification requires timely process review without reducing accountability.",
+      "contribution": "Substantive enacted change supersedes the earlier deferred operative-status candidate."
+    },
+    "relevantBindingChange": true,
+    "decision": "include",
+    "reason": "Propose a bounded selected provision and development for enacted reporting simplification, preserving the underlying Act dates and accountability duties. Repealed key-function reporting and map detail do not abolish maps.",
+    "linkedSourceIds": [
+      "au-far-act"
+    ],
+    "evidenceUrls": [
+      "https://www.legislation.gov.au/F2026L01491/asmade/text",
+      "https://www.apra.gov.au/news-and-publications/apra-and-asic-release-final-guidance-streamline-far-reporting",
+      "https://www.apra.gov.au/consultations/streamlining-far-administration"
+    ],
+    "rightsScope": "Legal facts and original Atlas summary/questions. APRA web CC BY 4.0; RG279 own text CC BY 3.0 Australia with ASIC attribution; no logos or third-party material.",
+    "publicationApproval": "pending; proposal only",
+    "supersedesId": "far-simplification-status-20261102",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 96.25,
+    "currentCorroboration": "APRA/ASIC release re-read 23 November; operative clause reviewed 16 November in retained source.",
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "apra-system-risk-outlook-20261116",
+    "title": "APRA outlook connects AI, operational risk and shared dependencies",
+    "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
+    "discovered": "2026-11-16",
+    "eventKey": "apra-system-risk-outlook-20261112",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete AI/cyber/common-dependency and operational resilience sections, publication metadata and planned 2027 stress-test statement; third-party figures not independently validated.",
+    "publicationDate": "2026-11-12",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "APRA is the primary issuer of this supervisory outlook and planned stress-test scope.",
+      "relevance": "Direct Australian prudential and financial-system relevance across priority roles.",
+      "impact": "Changes questions about AI, provider concentration and severe but plausible scenarios.",
+      "contribution": "Connects four risk channels and a planned2027 exercise; no duplicate new standard."
+    },
+    "relevantBindingChange": false,
+    "decision": "development-only",
+    "reason": "Development-only: connect institution use, external AI-enabled attacks, shared provider dependencies and wider economic shocks. Planned 2027 System Stress Test is scenario work, not a forecast or new AI standard.",
+    "linkedSourceIds": [
+      "apra-ai-letter-2026"
+    ],
+    "evidenceUrls": [
+      "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026"
+    ],
+    "rightsScope": "APRA own website text CC BY 4.0 with attribution. Original summary/questions, no figures or third-party statistics.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 90.0,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "nist-incident-practices-20261116",
+    "title": "Voluntary incident readiness and response for highly capable agents",
+    "url": "https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation",
+    "discovered": "2026-11-16",
+    "eventKey": "nist-si-incident-readiness-response-v1-20261016",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "All 14 PDF pages, footnotes, future-work and disclaimer reviewed; October 2026 version 1.0. No operational implementation or effectiveness assessment.",
+    "publicationDate": "2026-10-16",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "full-text",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "NIST, NSA and CISA are responsible for the original voluntary technical guidance.",
+      "relevance": "Direct relevance to highly capable agent oversight, incident response and assurance preparation.",
+      "impact": "Independent evidence, containment and human recovery decisions can alter evaluation design.",
+      "contribution": "Distinct ten-practice incident lifecycle and bounded uninstructed-control incident definition."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Propose a lasting reference, one selected evidence/recovery section and a development. Preserve training/evaluation focus, uninstructed control incident definition, human recovery decisions and voluntary reporting separate from legal duties.",
+    "linkedSourceIds": [
+      "nist-sp-800-218a"
+    ],
+    "evidenceUrls": [
+      "https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation",
+      "https://www.nist.gov/news-events/news/2026/10/key-practices-incident-readiness-and-response-super-intelligence-training"
+    ],
+    "rightsScope": "TLP:CLEAR permits broad sharing but retains standard copyright rules. Link official US-government report and provide original factual synopsis/prompts; no third-party figures or copied report.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 90.0,
+    "proposedSourceIds": [
+      "nist-si-incident-readiness-2026"
+    ],
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "mit-mitigations-metadata-20261116",
+    "title": "MIT mitigation repository expanded: metadata and historical-draft clarification",
+    "url": "https://airisk.mit.edu/ai-risk-mitigations",
+    "discovered": "2026-11-16",
+    "eventKey": "mit-mitigation-repository-nov2026-metadata",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Official overview, report cover/date precision, workbook About/data dictionary, identifier counts and foreign-key checks. Full 71-page methods and individual coding not reviewed.",
+    "publicationDate": null,
+    "dateBasis": "Report cover gives November 2026 only; exact publication day unknown. Workbook snapshot 8 October is a separate data date; original 2025 publication is historical.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 3,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 4
+    },
+    "scoreReasons": {
+      "authority": "Recognised original research repository; identifier and source counts checked, effectiveness not independently validated.",
+      "relevance": "Direct risk/control-evidence relevance across Atlas roles.",
+      "impact": "Expanded metadata requires a deliberate choice about the historical overview and any later migration.",
+      "contribution": "Major repository expansion and changed classification structure, limited here to metadata."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Update metadata from 831/13 to verified 2,206 mitigation IDs/47 source IDs and two-axis taxonomy description. Label older 2025 draft section historical; no automatic control-spine migration or effectiveness claim.",
+    "linkedSourceIds": [
+      "mit-ai-risk-mitigations"
+    ],
+    "evidenceUrls": [
+      "https://airisk.mit.edu/ai-risk-mitigations"
+    ],
+    "rightsScope": "Repository data CC BY 4.0, attribute MIT AI Risk Initiative, URL and data snapshot; original Atlas metadata synopsis and questions only.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 86.25,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "cps230-notification-precision-20261116",
+    "title": "CPS 230 incident notification: urgency plus distinct 72-hour and 24-hour triggers",
+    "url": "https://www.apra.gov.au/standards/cps-230",
+    "discovered": "2026-11-16",
+    "eventKey": "cps230-incident-notification-wording-20261116",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Full current HTML prudential standard including determination, notification provisions, footnotes and exempt-provider attachment.",
+    "publicationDate": "2026-04-23",
+    "dateBasis": "Determination dated 23 April; reviewed standard effective 1 July 2026. Existing notification duty and original requirement applicability date are not newly commenced by this wording correction.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "full-text",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "Current APRA prudential standard is the authoritative source for the exact notification wording.",
+      "relevance": "Direct Australian financial operational-resilience relevance across priority roles.",
+      "impact": "Prompt escalation and distinct outer limits change how the existing synopsis should be read.",
+      "contribution": "Useful correction of an existing duty; no new law, clock or commencement."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Correct req-cps230-incidents-near-misses to retain as soon as possible and the outer 72-hour limit after awareness, with material-impact trigger. Separately preserve 24-hour outside-tolerance critical-operation trigger; no new duty or clock.",
+    "linkedSourceIds": [
+      "apra-cps-230"
+    ],
+    "evidenceUrls": [
+      "https://www.apra.gov.au/standards/cps-230"
+    ],
+    "rightsScope": "APRA own legal text CC BY 4.0 with attribution; original narrow paraphrase/questions, no third-party material.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 86.25,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "asd-ai-attacks-canonical-20261116",
+    "title": "ASD AI-enabled cyber-attacks reference: canonical URL maintenance",
+    "url": "https://www.cyber.gov.au/publication/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises",
+    "discovered": "2026-11-16",
+    "eventKey": "asd-ai-enabled-attacks-canonical-url-20261116",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete official public overview only; linked full guide PDF not reviewed. Existing declared public-summary scope.",
+    "publicationDate": "2026-07-06",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 3,
+      "impact": 1,
+      "contribution": 1
+    },
+    "scoreReasons": {
+      "authority": "ASD official page supports its own canonical locator and public overview.",
+      "relevance": "Direct security/governance reference value, narrower than a cross-sector policy change.",
+      "impact": "URL maintenance improves access; content and decision criteria are unchanged.",
+      "contribution": "Minor canonical-locator correction; preserve original event date and prompts."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Replace redirected official source/section/development URLs only; preserve 6 July publication, summaries, prompts, mappings and timeline date. No new November event.",
+    "linkedSourceIds": [
+      "asd-ai-enabled-attacks"
+    ],
+    "evidenceUrls": [
+      "https://www.cyber.gov.au/publication/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises"
+    ],
+    "rightsScope": "Public factual metadata and original Atlas paraphrase/questions only; no images, logos, third-party text or full report reproduction.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 62.5,
+    "recordFinalizedOn": "2026-11-25"
+  }
+]

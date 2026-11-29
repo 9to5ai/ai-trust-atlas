@@ -137,12 +137,12 @@ export const frontierSources: SourceRecord[] = [
     "jurisdiction": "United States",
     "region": "United States",
     "authorityClass": "framework",
-    "authorityNote": "Draft reference; not final",
-    "status": "consultation",
+    "authorityNote": "Initial public draft; input window closed 6 October 2026, successor unconfirmed on reviewed overview",
+    "status": "closed-consultation",
     "published": "2026-08-07",
-    "lastVerified": "2026-09-08",
+    "lastVerified": "2026-11-23",
     "officialUrl": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
-    "summary": "The draft TEVV-Athlon framework describes a four-stage method for tailoring AI assessments to organisational objectives. The announced comment deadline is 6 October.",
+    "summary": "The draft TEVV-Athlon framework describes a four-stage method for tailoring AI assessments to organisational objectives. The announced input window closed 6 October 2026; no successor was confirmed on the reviewed overview.",
     "applicability": "Official public overview reviewed. Draft material may change. Use within the source’s stated audience and scope; topic connections are Atlas interpretation.",
     "sectors": [
       "Cross-sector"
@@ -158,14 +158,14 @@ export const frontierSources: SourceRecord[] = [
         "id": "nist-tevv-athlon-overview",
         "ref": "Official overview",
         "title": "NIST TEVV-Athlon",
-        "summary": "The draft TEVV-Athlon framework describes a four-stage method for tailoring AI assessments to organisational objectives. The announced comment deadline is 6 October.",
+        "summary": "The draft TEVV-Athlon framework describes a four-stage method for tailoring AI assessments to organisational objectives. The announced input window closed 6 October 2026; no successor was confirmed on the reviewed overview.",
         "conceptIds": [
           "evaluation",
           "evidence-quality",
           "impact-assessment"
         ],
         "sourceUrl": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
-        "reviewedAt": "2026-09-08",
+        "reviewedAt": "2026-11-23",
         "note": "Original synopsis of the official overview. No full-document or operating-effectiveness assessment implied."
       }
     ]
@@ -346,7 +346,7 @@ export const frontierSources: SourceRecord[] = [
     "status": "active",
     "published": "2026-07-06",
     "lastVerified": "2026-09-08",
-    "officialUrl": "https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/defending-against-ai-enabled-cyber-attacks/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises",
+    "officialUrl": "https://www.cyber.gov.au/publication/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises",
     "summary": "ASD’s enterprise guidance addresses executive accountability, faster vulnerability remediation, internet-facing services, access controls and tested recovery.",
     "applicability": "Official public overview reviewed. Use within the source’s stated audience and scope; topic connections are Atlas interpretation.",
     "sectors": [
@@ -371,7 +371,7 @@ export const frontierSources: SourceRecord[] = [
           "incident-response",
           "accountability"
         ],
-        "sourceUrl": "https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/defending-against-ai-enabled-cyber-attacks/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises",
+        "sourceUrl": "https://www.cyber.gov.au/publication/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises",
         "reviewedAt": "2026-09-08",
         "note": "Original synopsis of the official overview. No full-document or operating-effectiveness assessment implied."
       }

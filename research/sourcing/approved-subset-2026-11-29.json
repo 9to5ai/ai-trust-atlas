@@ -1,0 +1,43 @@
+{
+  "approvedOn": "2026-11-29",
+  "approval": "User: merge away, in response to the nine-proposal review.",
+  "candidateIds": [
+    "far-reporting-final-20261116",
+    "apra-system-risk-outlook-20261116",
+    "nist-incident-practices-20261116",
+    "mit-mitigations-metadata-20261116",
+    "cps230-notification-precision-20261116",
+    "asd-ai-attacks-canonical-20261116",
+    "eu-fria-draft-template-20261123",
+    "ico-agentic-closed-20261123",
+    "nist-tevv-window-closed-20261123"
+  ],
+  "excludedCandidateIds": [
+    "uk-agentic-resilience-scope-20261123",
+    "ecb-ai-stability-november-20261123"
+  ],
+  "baselineCommit": "9d977d943d3520aaa64d56ff67daf9be729009da",
+  "coverageStatus": "INCOMPLETE",
+  "monitoringRun": "run-2026-11-23.json",
+  "inventorySha256": "252c072d2a286c2f599d22fc271ac89d134aeada930304ff10e7c24d8217114c",
+  "scope": "Nine approved proposals only; original monitoring/check dates and unresolved backlog preserved. No incident/use-case admission, control/risk-model migration or unrelated earlier pending proposal.",
+  "editorialPrecision": [
+    "FAR development date follows 13 November APRA/ASIC release and commencement; selected section retains 12 November rule registration separately.",
+    "One contextual Atlas-synthesis link to existing SP800-218A supplies required source navigation, not a formal crosswalk or equivalence; both scopes and original review dates are explicit."
+  ],
+  "validation": "Local 236 tests/46 files, 592 cards/34 developments/four audiences, content/private-text gates, production build and10targeted desktop/mobile browser checks passed. Full hosted PR checks pending.",
+  "supportingChecks": {
+    "far-reporting-final-20261116": "supplemental:approved:far-reporting-final-20261116",
+    "apra-system-risk-outlook-20261116": "supplemental:approved:apra-system-risk-outlook-20261116",
+    "nist-incident-practices-20261116": "source:nist-si-incident-readiness-2026",
+    "mit-mitigations-metadata-20261116": "supplemental:approved:mit-mitigations-metadata-20261116",
+    "cps230-notification-precision-20261116": "source:apra-cps-230",
+    "asd-ai-attacks-canonical-20261116": "source:asd-ai-enabled-attacks",
+    "eu-fria-draft-template-20261123": "supplemental:approved:eu-fria-draft-template-20261123",
+    "ico-agentic-closed-20261123": "supplemental:approved:ico-agentic-closed-20261123",
+    "nist-tevv-window-closed-20261123": "source:nist-tevv-athlon"
+  },
+  "rightsAndScope": "Per-candidate evidence/rights boundaries in the selected dated ledgers and public source notes. All nine gates pass for bounded claims only.",
+  "releaseRun": "run-2026-11-29-approved.json",
+  "releaseCoverage": "INCOMPLETE: remaining required checks are not reviewed; original23November inventory and pending dates retained."
+}

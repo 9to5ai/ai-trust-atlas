@@ -1,0 +1,21 @@
+{
+  "recoveredOn": "2026-11-23",
+  "originalRunDate": "2026-11-16",
+  "status": "INTERRUPTED — original scratch inventory and candidate ledger not retained in vault",
+  "knownOriginalInventoryCount": 139,
+  "observedScratchRollup": {
+    "changed": 13,
+    "unchanged": 18,
+    "not reviewed": 114
+  },
+  "observedCarriedRows": 145,
+  "originalInventoryFileAvailable": false,
+  "originalInventoryHashAvailable": false,
+  "evidenceDirectory": ".source/inputs/atlas-sources-2026-11-16",
+  "baselineCommit": "3da4c02003a8bffbfad98fba579c04fed82fc971",
+  "validationOnOriginalRun": "Not completed before interruption. Do not treat later structural validation as a16November completed review.",
+  "recoveryBoundary": "Known prior observations are historical evidence at their recorded scope only. The durable9November backlog remains the source of original unresolved dates. A new23November inventory does not recreate or replace the missing16November original.",
+  "recoveredCandidateFile": "candidate-decisions-recovered-2026-11-16.json",
+  "recoveredEvidenceFile": "evidence-2026-11-23.json",
+  "validationBoundary": "23November compilation validation only;16November run remains interrupted and its original inventory cannot be recovered."
+}

@@ -1,3 +1,4 @@
+import { novemberDevelopmentPrompts } from './novemberSourceRefresh'
 import { auFrontierDevelopment, auFrontierDevelopmentPrompt } from './auFrontierProtections'
 import { rbnzFrontierDevelopment, rbnzFrontierDevelopmentPrompt } from './rbnzFrontierCyber'
 import { concepts } from './concepts'
@@ -778,7 +779,7 @@ const authoredDevelopmentPrompts: Record<string, Omit<DevelopmentPrompt, 'questi
     "followUp": "Which newly considered scenario has changed a deployment or control decision?"
   }
 }
-export const developmentPrompts: Record<string, DevelopmentPrompt> = { [auFrontierDevelopment.id]: auFrontierDevelopmentPrompt, ...Object.fromEntries(Object.entries(authoredDevelopmentPrompts).map(([id, prompt]) => [id, { ...prompt, questions: { ...prompt.questions, assurance: assuranceDevelopmentQuestions[id] ?? '' } }])), [rbnzFrontierDevelopment.id]: rbnzFrontierDevelopmentPrompt }
+export const developmentPrompts: Record<string, DevelopmentPrompt> = { [auFrontierDevelopment.id]: auFrontierDevelopmentPrompt, ...Object.fromEntries(Object.entries(authoredDevelopmentPrompts).map(([id, prompt]) => [id, { ...prompt, questions: { ...prompt.questions, assurance: assuranceDevelopmentQuestions[id] ?? '' } }])), [rbnzFrontierDevelopment.id]: rbnzFrontierDevelopmentPrompt, ...novemberDevelopmentPrompts }
 export function questionForDevelopment(item: Development, audience: Audience): Question | undefined {
   const prompt = developmentPrompts[item.id]
   if (!prompt) return undefined

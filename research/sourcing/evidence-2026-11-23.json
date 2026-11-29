@@ -1,0 +1,507 @@
+{
+  "reviewDate": "2026-11-23",
+  "currentEvidenceDirectory": ".source/inputs/atlas-sources-2026-11-23",
+  "historicalEvidenceDirectory": ".source/inputs/atlas-sources-2026-11-16",
+  "boundary": "Actual per-check scopes govern. Retrieval manifests are not substantive review. History recovered23November is not a completed16November run.",
+  "checks": [
+    {
+      "checkId": "source:nist-public-ai-documentation",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "unchanged",
+      "actualScope": "public metadata and overview only; full text not assessed",
+      "findings": "Official overview still describes 29 July zero draft, input by 16 September and possible later revision. Existing closed-consultation status supported. Accepted official redirect is not a technical-version change.",
+      "evidenceUrls": [
+        "https://www.nist.gov/super-intelligence/super-intelligence-standards"
+      ],
+      "evidenceFiles": [
+        "nist-documentation.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": null
+    },
+    {
+      "checkId": "source:nist-tevv-athlon",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "public metadata and overview only; full text not assessed",
+      "findings": "Initial public draft announced 7 August; input window ended 6 October. Existing consultation status needs closed-consultation wording; no successor established on reviewed overview.",
+      "evidenceUrls": [
+        "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems"
+      ],
+      "evidenceFiles": [
+        "nist-tevv.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": null
+    },
+    {
+      "checkId": "source:owasp-agent-control-standard",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "unchanged",
+      "actualScope": "public metadata and overview only; full text not assessed",
+      "findings": "Complete 1 September public overview supports middleware hooks and portable runtime policy; linked implementation not tested. Sidebar November guides are discovery leads only.",
+      "evidenceUrls": [
+        "https://genai.owasp.org/resource/agent-control-standard-acs/"
+      ],
+      "evidenceFiles": [
+        "owasp-acs.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": null
+    },
+    {
+      "checkId": "source:kr-fsc-ai-guidelines",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "unchanged",
+      "actualScope": "public metadata and overview only; full text not assessed",
+      "findings": "Complete 18 June English release and seven principles support proportionate self-regulatory guidance. Planned 22 June effect and legal caveat retained. Korean attachment and delivery of planned support tools not assessed.",
+      "evidenceUrls": [
+        "https://www.fsc.go.kr/eng/pr010101/87140"
+      ],
+      "evidenceFiles": [
+        "kr-fsc.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": null
+    },
+    {
+      "checkId": "source:csa-aicm-1-1",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "unchanged",
+      "actualScope": "Complete relevant public product metadata/overview only, as declared; detailed catalogue excluded.",
+      "findings": "Public product overview remains 247 objectives/18 domains with mapping claims. Licence-gated detailed catalogue, ownership and mapping accuracy not verified; no control migration.",
+      "evidenceUrls": [
+        "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1"
+      ],
+      "evidenceFiles": [
+        "csa-aicm.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": null
+    },
+    {
+      "checkId": "supplemental:ec-fria-template-notice",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "Complete official public notice/status and rights only; attachments excluded.",
+      "findings": "Complete 16 November notice and EU legal notice. Draft; feedback 15 January 2027 and separate voluntary testing interest 4 December 2026. Draft attachment not reviewed.",
+      "evidenceUrls": [
+        "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act",
+        "https://digital-strategy.ec.europa.eu/en/pages/legal-notice"
+      ],
+      "evidenceFiles": [
+        "fria.txt",
+        "ec-rights.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": null
+    },
+    {
+      "checkId": "supplemental:ico-agentic-status",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "Complete official public notice/status and rights only; attachments excluded.",
+      "findings": "Complete public overview and ICO reuse policy; closed 20 November, opened 8 October. Questionnaire and responses not assessed.",
+      "evidenceUrls": [
+        "https://citizen-space.ico.org.uk/regulatory-risk/agentic-ai-call-for-evidence/",
+        "https://cy.ico.org.uk/global/copyright-and-re-use-of-materials/"
+      ],
+      "evidenceFiles": [
+        "ico.txt",
+        "ico-rights.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": null
+    },
+    {
+      "checkId": "supplemental:far-amending-rules-2026",
+      "reviewed": "2026-11-16",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "Complete four-page amending instrument plus selected RG279 4.2.2; whole Act and guidance excluded.",
+      "findings": "Propose a bounded selected provision and development for enacted reporting simplification, preserving the underlying Act dates and accountability duties. Repealed key-function reporting and map detail do not abolish maps.",
+      "evidenceUrls": [
+        "https://www.legislation.gov.au/F2026L01491/asmade/text",
+        "https://www.apra.gov.au/news-and-publications/apra-and-asic-release-final-guidance-streamline-far-reporting",
+        "https://www.apra.gov.au/consultations/streamlining-far-administration"
+      ],
+      "evidenceFiles": [
+        "far-rules-text.txt",
+        "far-rules-register.txt",
+        "far-information.txt",
+        "far-release.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": "2026-11-23"
+    },
+    {
+      "checkId": "supplemental:apra-outlook-ai-2026",
+      "reviewed": "2026-11-16",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "AI, cyber, shared dependencies, resilience and stress-test sections, not all outlook topics.",
+      "findings": "Development-only: connect institution use, external AI-enabled attacks, shared provider dependencies and wider economic shocks. Planned 2027 System Stress Test is scenario work, not a forecast or new AI standard.",
+      "evidenceUrls": [
+        "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026"
+      ],
+      "evidenceFiles": [
+        "apra-outlook.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": "2026-11-23"
+    },
+    {
+      "checkId": "supplemental:nist-si-incident-practices",
+      "reviewed": "2026-11-16",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "Complete 14-page PDF, footnotes and limitations.",
+      "findings": "Propose a lasting reference, one selected evidence/recovery section and a development. Preserve training/evaluation focus, uninstructed control incident definition, human recovery decisions and voluntary reporting separate from legal duties.",
+      "evidenceUrls": [
+        "https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation",
+        "https://www.nist.gov/news-events/news/2026/10/key-practices-incident-readiness-and-response-super-intelligence-training"
+      ],
+      "evidenceFiles": [
+        "nist-incident.pdf",
+        "nist-incident.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": "2026-11-23"
+    },
+    {
+      "checkId": "supplemental:mit-mitigation-metadata",
+      "reviewed": "2026-11-16",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "Overview, report cover, workbook metadata, identifier counts and foreign keys only; full methods and coding excluded.",
+      "findings": "Update metadata from 831/13 to verified 2,206 mitigation IDs/47 source IDs and two-axis taxonomy description. Label older 2025 draft section historical; no automatic control-spine migration or effectiveness claim.",
+      "evidenceUrls": [
+        "https://airisk.mit.edu/ai-risk-mitigations"
+      ],
+      "evidenceFiles": [
+        "mit-mitigations.txt",
+        "mit-dataset-check.json",
+        "mit-mitigation-data.xlsx"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": "2026-11-23"
+    },
+    {
+      "checkId": "source:apra-cps-230",
+      "reviewed": "2026-11-16",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "Full current HTML prudential standard including determination, notification provisions, footnotes and exempt-provider attachment.",
+      "findings": "Correct req-cps230-incidents-near-misses to retain as soon as possible and the outer 72-hour limit after awareness, with material-impact trigger. Separately preserve 24-hour outside-tolerance critical-operation trigger; no new duty or clock.",
+      "evidenceUrls": [
+        "https://www.apra.gov.au/standards/cps-230"
+      ],
+      "evidenceFiles": [
+        "cps230.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": "2026-11-23"
+    },
+    {
+      "checkId": "source:asd-ai-enabled-attacks",
+      "reviewed": "2026-11-16",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "changed",
+      "actualScope": "Complete official public overview only; linked full guide PDF not reviewed. Existing declared public-summary scope.",
+      "findings": "Replace redirected official source/section/development URLs only; preserve 6 July publication, summaries, prompts, mappings and timeline date. No new November event.",
+      "evidenceUrls": [
+        "https://www.cyber.gov.au/publication/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises"
+      ],
+      "evidenceFiles": [
+        "asd-attacks.txt"
+      ],
+      "fullDeclaredScopeCompleted": true,
+      "recoveredOn": "2026-11-23"
+    },
+    {
+      "checkId": "supplemental:mit-risk-model-review",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Current public landing-page metadata only",
+      "findings": "Publisher now states 1,700+ risks from 65 frameworks. Underlying database, causal coding and existing 1,511 Atlas rows not compared.",
+      "evidenceUrls": [
+        "https://airisk.mit.edu/"
+      ],
+      "evidenceFiles": [
+        "mit-risk.txt"
+      ],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "source:mit-ai-risk-mitigations",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Current overview and recovered workbook metadata",
+      "findings": "2,206/47 metadata reconfirmed; full paper, taxonomy coding and control-model migration remain outstanding.",
+      "evidenceUrls": [
+        "https://airisk.mit.edu/ai-risk-mitigations"
+      ],
+      "evidenceFiles": [
+        "mit-mitigations.txt"
+      ],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "source:nist-ai-rmf-playbook",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Current public landing notice only",
+      "findings": "RMF revision underway; Playbook to follow. Voluntary suggestions are not a checklist. Linked action-by-action comparison incomplete.",
+      "evidenceUrls": [
+        "https://airc.nist.gov/airmf-resources/playbook/"
+      ],
+      "evidenceFiles": [
+        "nist-playbook.txt"
+      ],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "source:au-ai-adoption-guidance",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Current landing-page capture only",
+      "findings": "Six-practice comparison and detailed pages not completed; historical 12 October review now beyond 30-day target.",
+      "evidenceUrls": [
+        "https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-implementation-guidance"
+      ],
+      "evidenceFiles": [
+        "au-adoption.txt"
+      ],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "source:owasp-aisvs",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Current official README release policy only",
+      "findings": "Stable 1.01 and active 1.02 development distinguished; numbered requirements, levels and migration not compared.",
+      "evidenceUrls": [
+        "https://github.com/OWASP/AISVS"
+      ],
+      "evidenceFiles": [
+        "aisvs.txt"
+      ],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "source:au-far-act",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Current APRA/ASIC final release and recovered narrow amending instrument only",
+      "findings": "13 November reporting simplification reconfirmed; full FAR Act comparison remains unresolved since original date. Narrow binding candidate independently verified.",
+      "evidenceUrls": [
+        "https://www.apra.gov.au/news-and-publications/apra-and-asic-release-final-guidance-streamline-far-reporting"
+      ],
+      "evidenceFiles": [
+        "far-release.txt"
+      ],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "supplemental:uk-agentic-resilience",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Full official factsheet updated 3 November read; current Parliamentary stage and secondary legislation not reviewed.",
+      "findings": "Defer current-duty claims until current Bill stage and any secondary legislation are checked. Factsheet describes delegated powers, future consultation and affirmative procedure; no universal AI duty.",
+      "evidenceUrls": [
+        "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures"
+      ],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "supplemental:ecb-ai-stability",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Introduction, sections 2/3 and 4.1 selected text only; cross-population comparability limitations observed.",
+      "findings": "Defer: selected sections support dependency and systemic-risk questions, but publication day, complete methods/conclusions and rights not yet verified. Do not repeat survey or concentration figures.",
+      "evidenceUrls": [
+        "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html"
+      ],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "publisher:apra",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Selected notices/current metadata only, not entire original pending interval.",
+      "findings": "Candidate findings recorded independently; publisher backlog remains open.",
+      "evidenceUrls": [
+        "https://www.apra.gov.au/news-and-publications/apra-and-asic-release-final-guidance-streamline-far-reporting"
+      ],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "publisher:ec",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Selected notices/current metadata only, not entire original pending interval.",
+      "findings": "Candidate findings recorded independently; publisher backlog remains open.",
+      "evidenceUrls": [
+        "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+      ],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "publisher:owasp",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Selected notices/current metadata only, not entire original pending interval.",
+      "findings": "Candidate findings recorded independently; publisher backlog remains open.",
+      "evidenceUrls": [
+        "https://genai.owasp.org/resource/agent-control-standard-acs/"
+      ],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "publisher:mit",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Selected notices/current metadata only, not entire original pending interval.",
+      "findings": "Candidate findings recorded independently; publisher backlog remains open.",
+      "evidenceUrls": [
+        "https://airisk.mit.edu/ai-risk-mitigations"
+      ],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:1",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:2",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:3",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:4",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:5",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:6",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:7",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:8",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:9",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    },
+    {
+      "checkId": "topic:10",
+      "reviewed": "2026-11-23",
+      "reviewer": "Codex / AI Trust Atlas",
+      "result": "not reviewed",
+      "actualScope": "Recent-week discovery query only, after 15 November and before 24 November; historical pending interval not fully assessed.",
+      "findings": "Registered topical query executed. Selected primary leads assessed separately; search results alone do not complete interval coverage. Final supplier/agentic batch output was truncated and not fully assessed.",
+      "evidenceUrls": [],
+      "evidenceFiles": [],
+      "fullDeclaredScopeCompleted": false
+    }
+  ]
+}
