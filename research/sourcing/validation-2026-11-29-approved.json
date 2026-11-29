@@ -1,0 +1,53 @@
+{
+  "scope": "Nine specifically approved candidates only; implementation on latest main9d977d9",
+  "unitTests": {
+    "passed": true,
+    "files": 46,
+    "tests": 236
+  },
+  "questions": {
+    "passed": true,
+    "cards": 592,
+    "developments": 34,
+    "audiences": 4
+  },
+  "contentGates": "passed",
+  "build": {
+    "passed": true,
+    "firstLoadGzipKb": 405.9,
+    "budgetKb": 406,
+    "previousBudgetKb": 401,
+    "webglGzipKb": 153.7,
+    "webglBudgetKb": 190,
+    "budgetBasis": "Measured growth from approved source/development content and questions, next whole-KB ceiling; graphics budget unchanged.",
+    "warning": "Generic Vite large-chunk warning retained"
+  },
+  "targetedBrowser": {
+    "passed": true,
+    "desktop": 5,
+    "mobile": 5,
+    "scope": "Four roles, citations and saved meeting briefs for the new source and four changed/new sections."
+  },
+  "releaseCoverage": {
+    "status": "INCOMPLETE",
+    "missing": [],
+    "unreviewed": 136,
+    "expectedExit": 1,
+    "schemaOrEvidenceErrors": []
+  },
+  "historicMonitoringCoverage": {
+    "status": "INCOMPLETE",
+    "unreviewed": 125,
+    "over30DaysAsOf23November": 99
+  },
+  "excluded": [
+    "UK agentic-resilience deferred lead",
+    "ECB financial-stability deferred lead",
+    "other older unapproved candidates",
+    "incident/operator-use-case admission",
+    "automatic risk/control model migration"
+  ],
+  "immutableInventoryHash": "252c072d2a286c2f599d22fc271ac89d134aeada930304ff10e7c24d8217114c",
+  "hostedChecks": "pending",
+  "publication": "pending"
+}

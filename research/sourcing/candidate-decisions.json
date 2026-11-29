@@ -3065,5 +3065,595 @@
     "linkedSourceIds": [
       "au-frontier-ai-protections-proposal"
     ]
+  },
+  {
+    "id": "far-simplification-status-20261102",
+    "title": "FAR simplification: proposals versus operative changes",
+    "url": "https://www.apra.gov.au/news-and-publications/apra-and-asic-announce-far-changes-reduce-administrative-burden",
+    "discovered": "2026-11-02",
+    "eventKey": "far-simplification-operative-status-20261102",
+    "sourceType": "regulatory-announcement",
+    "authorityNote": "APRA/ASIC announcements and official legislation version register; the operative regulator-rule amendments remain unassessed.",
+    "scope": "June announcement, FAR Act versions list and ASIC RG1 portal-change note only. Full current Act, regulator rules, amendment commencement and individual applicability are not reviewed.",
+    "publicationDate": "2026-06-16",
+    "dateBasis": "Original reform announcement dated 16 June. October statement is a later reference; ASIC portal note separately identifies 16 October 2026.",
+    "reviewed": "2026-11-03",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": false,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 1
+    },
+    "scoreReasons": {
+      "authority": "Original regulators and Federal Register.",
+      "relevance": "Direct financial-sector accountability relevance.",
+      "impact": "Potential reporting and accountability-process implications warrant operative-status review.",
+      "contribution": "Known proposals; no independently verified new FAR Act amendment."
+    },
+    "relevantBindingChange": false,
+    "decision": "defer",
+    "reason": "Do not turn the October speech into a claim that proposed FAR Act/rule reforms have commenced. Federal Register lists latest Act compilation C2025C00148, 21 February 2025. ASIC describes a separate responsible-manager portal process change from 16 October; it is not proof of changed FAR duties.",
+    "linkedSourceIds": [
+      "au-far-act",
+      "au-corporations-act"
+    ],
+    "evidenceUrls": [
+      "https://www.apra.gov.au/news-and-publications/apra-and-asic-announce-far-changes-reduce-administrative-burden",
+      "https://www.legislation.gov.au/C2023A00067/latest/versions",
+      "https://www.asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-1-applying-for-and-varying-an-afs-licence"
+    ],
+    "supportingCheckIds": [
+      "source:au-far-act",
+      "publisher:apra",
+      "topic:1"
+    ],
+    "publicationApproval": "pending; proposal-only scheduled review",
+    "firstEvidenceInspection": "2026-11-02",
+    "weightedScore": 82.5,
+    "potentialBindingChangeNeedsReview": true
+  },
+  {
+    "id": "far-reporting-final-20261116",
+    "title": "FAR reporting simplification commenced 13 November; core accountability unchanged",
+    "url": "https://www.legislation.gov.au/F2026L01491/asmade/text",
+    "discovered": "2026-11-16",
+    "eventKey": "far-simplification-operative-status-20261102",
+    "sourceType": "regulatory-guidance",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Full four-page amending rules, registration and commencement clause; official APRA/ASIC release; RG279 selected section 4.2.2 and cover/licence, not full guidance.",
+    "publicationDate": "2026-11-12",
+    "dateBasis": "Made 9 November; registered 12 November; section 2 commences day after registration, 13 November 2026. Register effective metadata is not substituted for operative clause.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "full-text",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 4,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "Federal Register operative amendment and APRA/ASIC final release establish the narrow commenced change.",
+      "relevance": "Direct Australian financial-accountability relevance across priority roles.",
+      "impact": "Commenced reporting simplification requires timely process review without reducing accountability.",
+      "contribution": "Substantive enacted change supersedes the earlier deferred operative-status candidate."
+    },
+    "relevantBindingChange": true,
+    "decision": "include",
+    "reason": "Propose a bounded selected provision and development for enacted reporting simplification, preserving the underlying Act dates and accountability duties. Repealed key-function reporting and map detail do not abolish maps.",
+    "linkedSourceIds": [
+      "au-far-act"
+    ],
+    "evidenceUrls": [
+      "https://www.legislation.gov.au/F2026L01491/asmade/text",
+      "https://www.apra.gov.au/news-and-publications/apra-and-asic-release-final-guidance-streamline-far-reporting",
+      "https://www.apra.gov.au/consultations/streamlining-far-administration"
+    ],
+    "rightsScope": "Legal facts and original Atlas summary/questions. APRA web CC BY 4.0; RG279 own text CC BY 3.0 Australia with ASIC attribution; no logos or third-party material.",
+    "publicationApproval": "pending; proposal only",
+    "supersedesId": "far-simplification-status-20261102",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 96.25,
+    "currentCorroboration": "APRA/ASIC release re-read 23 November; operative clause reviewed 16 November in retained source.",
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "apra-system-risk-outlook-20261116",
+    "title": "APRA outlook connects AI, operational risk and shared dependencies",
+    "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
+    "discovered": "2026-11-16",
+    "eventKey": "apra-system-risk-outlook-20261112",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete AI/cyber/common-dependency and operational resilience sections, publication metadata and planned 2027 stress-test statement; third-party figures not independently validated.",
+    "publicationDate": "2026-11-12",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "APRA is the primary issuer of this supervisory outlook and planned stress-test scope.",
+      "relevance": "Direct Australian prudential and financial-system relevance across priority roles.",
+      "impact": "Changes questions about AI, provider concentration and severe but plausible scenarios.",
+      "contribution": "Connects four risk channels and a planned2027 exercise; no duplicate new standard."
+    },
+    "relevantBindingChange": false,
+    "decision": "development-only",
+    "reason": "Development-only: connect institution use, external AI-enabled attacks, shared provider dependencies and wider economic shocks. Planned 2027 System Stress Test is scenario work, not a forecast or new AI standard.",
+    "linkedSourceIds": [
+      "apra-ai-letter-2026"
+    ],
+    "evidenceUrls": [
+      "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026"
+    ],
+    "rightsScope": "APRA own website text CC BY 4.0 with attribution. Original summary/questions, no figures or third-party statistics.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 90.0,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "nist-incident-practices-20261116",
+    "title": "Voluntary incident readiness and response for highly capable agents",
+    "url": "https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation",
+    "discovered": "2026-11-16",
+    "eventKey": "nist-si-incident-readiness-response-v1-20261016",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "All 14 PDF pages, footnotes, future-work and disclaimer reviewed; October 2026 version 1.0. No operational implementation or effectiveness assessment.",
+    "publicationDate": "2026-10-16",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "full-text",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "NIST, NSA and CISA are responsible for the original voluntary technical guidance.",
+      "relevance": "Direct relevance to highly capable agent oversight, incident response and assurance preparation.",
+      "impact": "Independent evidence, containment and human recovery decisions can alter evaluation design.",
+      "contribution": "Distinct ten-practice incident lifecycle and bounded uninstructed-control incident definition."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Propose a lasting reference, one selected evidence/recovery section and a development. Preserve training/evaluation focus, uninstructed control incident definition, human recovery decisions and voluntary reporting separate from legal duties.",
+    "linkedSourceIds": [
+      "nist-sp-800-218a"
+    ],
+    "evidenceUrls": [
+      "https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation",
+      "https://www.nist.gov/news-events/news/2026/10/key-practices-incident-readiness-and-response-super-intelligence-training"
+    ],
+    "rightsScope": "TLP:CLEAR permits broad sharing but retains standard copyright rules. Link official US-government report and provide original factual synopsis/prompts; no third-party figures or copied report.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 90.0,
+    "proposedSourceIds": [
+      "nist-si-incident-readiness-2026"
+    ],
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "mit-mitigations-metadata-20261116",
+    "title": "MIT mitigation repository expanded: metadata and historical-draft clarification",
+    "url": "https://airisk.mit.edu/ai-risk-mitigations",
+    "discovered": "2026-11-16",
+    "eventKey": "mit-mitigation-repository-nov2026-metadata",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Official overview, report cover/date precision, workbook About/data dictionary, identifier counts and foreign-key checks. Full 71-page methods and individual coding not reviewed.",
+    "publicationDate": null,
+    "dateBasis": "Report cover gives November 2026 only; exact publication day unknown. Workbook snapshot 8 October is a separate data date; original 2025 publication is historical.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 3,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 4
+    },
+    "scoreReasons": {
+      "authority": "Recognised original research repository; identifier and source counts checked, effectiveness not independently validated.",
+      "relevance": "Direct risk/control-evidence relevance across Atlas roles.",
+      "impact": "Expanded metadata requires a deliberate choice about the historical overview and any later migration.",
+      "contribution": "Major repository expansion and changed classification structure, limited here to metadata."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Update metadata from 831/13 to verified 2,206 mitigation IDs/47 source IDs and two-axis taxonomy description. Label older 2025 draft section historical; no automatic control-spine migration or effectiveness claim.",
+    "linkedSourceIds": [
+      "mit-ai-risk-mitigations"
+    ],
+    "evidenceUrls": [
+      "https://airisk.mit.edu/ai-risk-mitigations"
+    ],
+    "rightsScope": "Repository data CC BY 4.0, attribute MIT AI Risk Initiative, URL and data snapshot; original Atlas metadata synopsis and questions only.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 86.25,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "cps230-notification-precision-20261116",
+    "title": "CPS 230 incident notification: urgency plus distinct 72-hour and 24-hour triggers",
+    "url": "https://www.apra.gov.au/standards/cps-230",
+    "discovered": "2026-11-16",
+    "eventKey": "cps230-incident-notification-wording-20261116",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Full current HTML prudential standard including determination, notification provisions, footnotes and exempt-provider attachment.",
+    "publicationDate": "2026-04-23",
+    "dateBasis": "Determination dated 23 April; reviewed standard effective 1 July 2026. Existing notification duty and original requirement applicability date are not newly commenced by this wording correction.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "full-text",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "Current APRA prudential standard is the authoritative source for the exact notification wording.",
+      "relevance": "Direct Australian financial operational-resilience relevance across priority roles.",
+      "impact": "Prompt escalation and distinct outer limits change how the existing synopsis should be read.",
+      "contribution": "Useful correction of an existing duty; no new law, clock or commencement."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Correct req-cps230-incidents-near-misses to retain as soon as possible and the outer 72-hour limit after awareness, with material-impact trigger. Separately preserve 24-hour outside-tolerance critical-operation trigger; no new duty or clock.",
+    "linkedSourceIds": [
+      "apra-cps-230"
+    ],
+    "evidenceUrls": [
+      "https://www.apra.gov.au/standards/cps-230"
+    ],
+    "rightsScope": "APRA own legal text CC BY 4.0 with attribution; original narrow paraphrase/questions, no third-party material.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 86.25,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "asd-ai-attacks-canonical-20261116",
+    "title": "ASD AI-enabled cyber-attacks reference: canonical URL maintenance",
+    "url": "https://www.cyber.gov.au/publication/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises",
+    "discovered": "2026-11-16",
+    "eventKey": "asd-ai-enabled-attacks-canonical-url-20261116",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete official public overview only; linked full guide PDF not reviewed. Existing declared public-summary scope.",
+    "publicationDate": "2026-07-06",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-16",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 3,
+      "impact": 1,
+      "contribution": 1
+    },
+    "scoreReasons": {
+      "authority": "ASD official page supports its own canonical locator and public overview.",
+      "relevance": "Direct security/governance reference value, narrower than a cross-sector policy change.",
+      "impact": "URL maintenance improves access; content and decision criteria are unchanged.",
+      "contribution": "Minor canonical-locator correction; preserve original event date and prompts."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Replace redirected official source/section/development URLs only; preserve 6 July publication, summaries, prompts, mappings and timeline date. No new November event.",
+    "linkedSourceIds": [
+      "asd-ai-enabled-attacks"
+    ],
+    "evidenceUrls": [
+      "https://www.cyber.gov.au/publication/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises"
+    ],
+    "rightsScope": "Public factual metadata and original Atlas paraphrase/questions only; no images, logos, third-party text or full report reproduction.",
+    "publicationApproval": "pending; proposal only",
+    "recoveredOn": "2026-11-23",
+    "recoveryBoundary": "Historical observation recovered from preserved raw evidence; original 16 November run inventory unavailable. This does not certify that interrupted run.",
+    "weightedAttentionScore": 62.5,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "eu-fria-draft-template-20261123",
+    "title": "EU draft fundamental-rights assessment template: feedback and voluntary testing",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act",
+    "discovered": "2026-11-23",
+    "eventKey": "ec-art27-fria-draft-template-20261116",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete official 16 November notice and legal notice; downloaded draft template/explanatory notice not reviewed.",
+    "publicationDate": "2026-11-16",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-23",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "European Commission is responsible for the Article27 template consultation notice, not proof that the attachment is final.",
+      "relevance": "The scoped rights-assessment preparation directly concerns Board, Executive, Regulator and Assurance audiences.",
+      "impact": "Two distinct upcoming dates change preparation and voluntary participation choices.",
+      "contribution": "New draft tool and testing opportunity, distinct from existing AI Act duties."
+    },
+    "relevantBindingChange": false,
+    "decision": "development-only",
+    "reason": "Propose one development card: testing interest by 4 December 2026; feedback by 15 January 2027. Participation voluntary. No new requirement or immediate universal FRIA duty.",
+    "linkedSourceIds": [
+      "eu-ai-act"
+    ],
+    "evidenceUrls": [
+      "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act",
+      "https://digital-strategy.ec.europa.eu/en/pages/legal-notice"
+    ],
+    "rightsScope": "EU own text CC BY 4.0: attribute European Commission/title/link and identify original Atlas paraphrase. Exclude Getty photograph, logos and third-party content.",
+    "publicationApproval": "pending; proposal only",
+    "weightedAttentionScore": 90.0,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "ico-agentic-consultation-access-20261102",
+    "title": "ICO agentic consultation: access check required",
+    "url": "https://ico.org.uk/about-the-ico/ico-and-stakeholder-consultations/2026/10/agentic-ai-call-for-evidence/",
+    "discovered": "2026-11-02",
+    "eventKey": "ico-agentic-call-for-evidence-20261008",
+    "sourceType": "consultation",
+    "authorityNote": "Official ICO indexed notice; no substantive consultation text inspected because direct access is blocked.",
+    "scope": "Search-index metadata only; canonical and Welsh pages returned 403 and in-app browser showed security verification. Consultation body, questions and rights are unverified.",
+    "publicationDate": null,
+    "dateBasis": "Indexed page suggests 8 October opening and 20 November close; dates remain leads until the primary notice can be read.",
+    "reviewed": "2026-11-03",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "unreviewed",
+    "gates": {
+      "provenance": true,
+      "evidence": false,
+      "rights": false,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "Original regulator host identifiable, though actual text is inaccessible.",
+      "relevance": "Data protection and agents directly concern target audiences.",
+      "impact": "An approaching consultation deadline could warrant attention if verified.",
+      "contribution": "Potential distinct consultation; not admitted from a snippet."
+    },
+    "relevantBindingChange": false,
+    "decision": "defer",
+    "reason": "Retain access-blocked lead and potential closing date for verification. No guidance, duty or deadline published into Atlas. No security challenge bypass.",
+    "linkedSourceIds": [
+      "uk-ico-ai-guidance"
+    ],
+    "evidenceUrls": [
+      "https://ico.org.uk/about-the-ico/ico-and-stakeholder-consultations/2026/10/agentic-ai-call-for-evidence/"
+    ],
+    "supportingCheckIds": [
+      "topic:1"
+    ],
+    "publicationApproval": "pending; proposal-only scheduled review",
+    "firstEvidenceInspection": "2026-11-02",
+    "weightedScore": 86.25
+  },
+  {
+    "id": "ico-agentic-consultation-verified-20261109",
+    "title": "ICO agentic consultation notice verified; closes 20 November",
+    "url": "https://citizen-space.ico.org.uk/regulatory-risk/agentic-ai-call-for-evidence/",
+    "discovered": "2026-11-09",
+    "eventKey": "ico-agentic-call-for-evidence-20261008",
+    "sourceType": "consultation",
+    "authorityNote": "ICO official consultation service; authoritative for notice and dates, not final law or guidance.",
+    "scope": "Complete public consultation overview and first survey-introduction page, with ICO copyright terms. The remaining nine survey pages, draft guidance and response evidence were not reviewed.",
+    "publicationDate": "2026-10-08",
+    "dateBasis": "Official consultation page explicitly opened 8 October and closes 20 November 2026. Review date does not create recency.",
+    "reviewed": "2026-11-09",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "Original regulator consultation notice.",
+      "relevance": "Direct agentic privacy relevance to Atlas audiences.",
+      "impact": "A currently open consultation offers a specific time-bounded evidence consideration.",
+      "contribution": "Previously blocked notice now verified; not a newly issued November guidance document."
+    },
+    "relevantBindingChange": false,
+    "decision": "development-only",
+    "reason": "Propose a narrow dated consultation card and original Atlas questions linked to existing ICO guidance. Dates and consultation identity only; no copied questionnaire, logo, responses, new duties, or claim that participation is required.",
+    "linkedSourceIds": [
+      "uk-ico-ai-guidance"
+    ],
+    "evidenceUrls": [
+      "https://citizen-space.ico.org.uk/regulatory-risk/agentic-ai-call-for-evidence/",
+      "https://cy.ico.org.uk/global/copyright-and-re-use-of-materials/"
+    ],
+    "supportingCheckIds": [
+      "topic:4",
+      "topic:10"
+    ],
+    "publicationApproval": "pending; proposals only",
+    "supersedesId": "ico-agentic-consultation-access-20261102",
+    "rightsScope": "Narrow public notice metadata and independently authored prompts; ICO text OGL v3.0 terms checked through official Welsh-site counterpart. Attribution retained; no logo, survey questions or respondent data copied. No general licence over third-party survey platform asserted.",
+    "weightedScore": 86.25
+  },
+  {
+    "id": "ico-agentic-closed-20261123",
+    "title": "ICO agentic call for evidence closed 20 November",
+    "url": "https://citizen-space.ico.org.uk/regulatory-risk/agentic-ai-call-for-evidence/",
+    "discovered": "2026-11-23",
+    "eventKey": "ico-agentic-call-for-evidence-20261008",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete public consultation overview/closed badge and ICO re-use policy; questionnaire, responses and draft guidance not substantively reviewed.",
+    "publicationDate": "2026-10-08",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-23",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 3,
+      "impact": 2,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "ICO official consultation page explicitly records opening and closure.",
+      "relevance": "Direct agentic privacy context, with a narrower audience than a cross-sector governance change.",
+      "impact": "Corrects a pending open-status proposal; no new operational or legal requirement.",
+      "contribution": "Useful status clarification that supersedes the same event rather than duplicating it."
+    },
+    "relevantBindingChange": false,
+    "decision": "development-only",
+    "reason": "Replace the pending open-consultation proposal with closed 20 November status; retain draft status and 8 October opening date. Final guidance unconfirmed.",
+    "linkedSourceIds": [
+      "uk-ico-ai-guidance"
+    ],
+    "evidenceUrls": [
+      "https://citizen-space.ico.org.uk/regulatory-risk/agentic-ai-call-for-evidence/",
+      "https://cy.ico.org.uk/global/copyright-and-re-use-of-materials/"
+    ],
+    "rightsScope": "ICO own text OGL v3.0 with attribution. Original Atlas status summary/questions; no survey text, third-party Citizen Space material, photographs or logos.",
+    "publicationApproval": "pending; proposal only",
+    "supersedesId": "ico-agentic-consultation-verified-20261109",
+    "weightedAttentionScore": 72.5,
+    "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "nist-tevv-window-closed-20261123",
+    "title": "NIST TEVV-Athlon input window closed; framework remains draft",
+    "url": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
+    "discovered": "2026-11-23",
+    "eventKey": "nist-tevv-athlon-initial-draft-20260807-status",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing authority for this bounded claim; authority does not establish applicability, effectiveness or assurance.",
+    "scope": "Complete official public overview, abstract, request for input and dates only; full draft methods not reviewed.",
+    "publicationDate": "2026-08-07",
+    "dateBasis": "Official original publication date; review date does not create recency.",
+    "reviewed": "2026-11-23",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 3,
+      "impact": 2,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "NIST official overview establishes its own initial-draft and input-window dates.",
+      "relevance": "Direct value for specialist evaluation and assurance discussions.",
+      "impact": "Improves the accuracy of the existing draft reference and consultation window.",
+      "contribution": "Clarifies status; does not establish a final framework or new method release."
+    },
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "Correct consultation status to closed-consultation and state that the 6 October input deadline has passed. Preserve initial public draft, 7 August publication, original prompts and mappings; successor not confirmed on reviewed overview.",
+    "linkedSourceIds": [
+      "nist-tevv-athlon"
+    ],
+    "evidenceUrls": [
+      "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems"
+    ],
+    "rightsScope": "Public factual metadata and original Atlas paraphrase/questions only; no images, logos, third-party text or full report reproduction.",
+    "publicationApproval": "pending; proposal only",
+    "weightedAttentionScore": 72.5,
+    "recordFinalizedOn": "2026-11-25"
   }
 ]

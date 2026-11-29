@@ -1,3 +1,4 @@
+import { novemberIncidentContextRelation } from './novemberSourceRefresh'
 import { auFrontierPlanRelation } from './auFrontierProtections'
 import { csiroTuringRelation } from './csiroScalableOversight'
 import { assuranceRelations } from './assurance'
@@ -9,6 +10,7 @@ import type { InstrumentRelation } from '../types'
 import { expandedRelations } from './expandedRelations'
 
 const coreRelations: InstrumentRelation[] = [
+  novemberIncidentContextRelation,
   auFrontierPlanRelation,
   csiroTuringRelation,
   { id: 'turing-agentic-evaluation-context', sourceId: 'uk-turing-agentic-assurance', targetId: 'uk-aisi-inspect', type: 'aligns-with', explanation: 'Atlas interpretation: the research reference and Inspect are relevant to evaluation discussions. A research report and an evaluation tool have different purposes; this link establishes no equivalent obligations or validated assurance method.', basis: 'cross-framework-synthesis', confidence: 'medium', sourceAnchors: ['Turing report title and Section 4 reading locator', 'Inspect public overview: evaluation tooling', 'Atlas thematic interpretation only'] },

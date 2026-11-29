@@ -1,0 +1,244 @@
+{
+  "status": "PROPOSAL ONLY; human approval required before implementation/publication",
+  "baselineCommit": "3da4c02003a8bffbfad98fba579c04fed82fc971",
+  "readyCandidateIds": [
+    "far-reporting-final-20261116",
+    "apra-system-risk-outlook-20261116",
+    "nist-incident-practices-20261116",
+    "mit-mitigations-metadata-20261116",
+    "cps230-notification-precision-20261116",
+    "asd-ai-attacks-canonical-20261116",
+    "eu-fria-draft-template-20261123",
+    "ico-agentic-closed-20261123",
+    "nist-tevv-window-closed-20261123"
+  ],
+  "deferredCandidateIds": [
+    "uk-agentic-resilience-scope-20261123",
+    "ecb-ai-stability-november-20261123"
+  ],
+  "approvalScope": "No approval inferred for this newly compiled subset. Earlier approvals remain limited to their named releases.",
+  "proposals": [
+    {
+      "candidateId": "eu-fria-draft-template-20261123",
+      "action": "Add one development linked to eu-ai-act; no permanent source node.",
+      "title": "EU seeks feedback and voluntary testing of draft rights-impact template",
+      "publicationDate": "2026-11-16",
+      "status": "Draft template; feedback open",
+      "summary": "The European Commission published a draft template for certain deployers’ Article 27 fundamental-rights assessments. Voluntary testing expressions of interest are due4 December 2026; feedback is due15 January 2027. The notice states the relevant obligation applies from2 December 2027. The attachment has not been assessed by Atlas.",
+      "questions": {
+        "board": "Which planned high-risk AI use could need a fundamental-rights assessment, and who owns that decision?",
+        "executive": "Can we test the draft template against one planned use while keeping the legal scope assessment explicit?",
+        "regulator": "What supports the deployer’s assessment of Article 27 scope and its proposed notification process?",
+        "assurance": "Which parts of the draft assessment rest on verified evidence, and which controls remain untested?"
+      },
+      "affectedConcepts": [
+        "impact-assessment",
+        "human-rights",
+        "accountability",
+        "evidence-quality"
+      ],
+      "riskThemes": [
+        "rights impacts",
+        "scope misclassification"
+      ],
+      "controlThemes": [
+        "impact assessment",
+        "accountable ownership",
+        "traceable evidence"
+      ],
+      "mappings": "No new formal mapping; existing Article 27 references remain. Themes and questions are Atlas interpretation."
+    },
+    {
+      "candidateId": "ico-agentic-closed-20261123",
+      "action": "Supersede pending9November proposal, not a published card.",
+      "status": "Consultation closed20 November 2026; draft guidance; final guidance unconfirmed",
+      "publicationDate": "2026-10-08",
+      "summary": "The ICO call for evidence on agentic AI closed20 November 2026. Closure does not establish final guidance or new duties.",
+      "questions": "Retain the four original Atlas role prompts from candidate-decisions-2026-11-09/proposed-refresh-2026-11-09; no duplicate prompts.",
+      "mappings": "None; linked existing ICO reference only."
+    },
+    {
+      "candidateId": "nist-tevv-window-closed-20261123",
+      "action": "Change nist-tevv-athlon source and existing development status/authority wording; preserve IDs and prompts.",
+      "status": "closed-consultation",
+      "publicationDate": "2026-08-07",
+      "authorityNote": "Initial public draft NIST AI 200-2; input window closed6 October 2026. No successor confirmed on reviewed overview.",
+      "summary": "Draft four-stage framework for tailored AI evaluation; the announced comment window has closed. Full draft methods were not reviewed in this batch.",
+      "questions": "Retain all four authored role prompts on each existing affected card; date/status clarification only.",
+      "mappings": "Preserve existing mappings; no technical or effectiveness inference."
+    },
+    {
+      "candidateId": "far-reporting-final-20261116",
+      "action": "Add selected FAR reporting-simplification section and one development; preserve Act publication/effect dates, source prompts and existing mappings.",
+      "publicationDate": "2026-11-12",
+      "effectiveDate": "2026-11-13",
+      "status": "Commenced rule change; associated final guidance",
+      "locator": "F2026L01491 section2 and Schedule1; RG279 section4.2.2",
+      "summary": "Amending rules remove key-function reporting fields from the FAR register from13 November 2026. Final guidance removes the need for maps to identify who reports directly to an accountable person; maps still identify whom that person reports to. Core accountability obligations are unchanged. Portal fields may remain while provision of key-function information is voluntary.",
+      "selectedSectionQuestions": {
+        "board": "Who confirms that reporting simplification leaves our accountable ownership and oversight intact?",
+        "executive": "Which key-function register fields and map details can change while preserving who each accountable person reports to?",
+        "regulator": "How has the entity separated the commenced rule change from unchanged accountability obligations?",
+        "assurance": "Can we trace each removed reporting field to the amendment or guidance paragraph and verify the retained map information?"
+      },
+      "developmentQuestions": {
+        "board": "Does the reporting change affect who remains accountable for our AI-related responsibilities?",
+        "executive": "What needs updating in our FAR reporting process following the13November commencement?",
+        "regulator": "Can the entity explain which administrative requirements changed and which obligations remain?",
+        "assurance": "What evidence shows that updated reporting instructions preserve the required accountability information?"
+      },
+      "affectedConcepts": [
+        "accountability",
+        "documentation",
+        "traceability"
+      ],
+      "riskThemes": [
+        "confusing reduced reporting with reduced accountability"
+      ],
+      "controlThemes": [
+        "accountable ownership",
+        "accurate regulatory records"
+      ],
+      "mappings": "No new formal crosswalk or AI applicability determination."
+    },
+    {
+      "candidateId": "apra-system-risk-outlook-20261116",
+      "action": "Add one development linked to apra-ai-letter-2026; no new permanent source.",
+      "publicationDate": "2026-11-12",
+      "status": "Supervisory outlook; planned scenario exercise",
+      "summary": "APRA connects AI use within institutions, external AI-enabled threats, shared-provider dependencies and wider economic disruption. Its planned2027 System Stress Test will examine severe but plausible AI-driven shocks. This is neither a forecast nor a new standalone AI prudential standard.",
+      "questions": {
+        "board": "Where could AI and shared service providers create connected exposures across our business?",
+        "executive": "Have we assessed internal AI use, AI-enabled external attacks, supplier dependencies and economic shocks separately?",
+        "regulator": "What evidence supports the entity’s assessment of shared dependencies and severe but plausible AI scenarios?",
+        "assurance": "Which dependency assumptions and recovery plans have been tested, and what remains a scenario rather than observed evidence?"
+      },
+      "affectedConcepts": [
+        "systemic-risk",
+        "supply-chain",
+        "operational-resilience"
+      ],
+      "riskThemes": [
+        "correlated disruption",
+        "common provider concentration"
+      ],
+      "controlThemes": [
+        "dependency inventory",
+        "scenario analysis",
+        "recovery testing"
+      ],
+      "mappings": "No new formal mappings, prevalence claims or effectiveness conclusions."
+    },
+    {
+      "candidateId": "nist-incident-practices-20261116",
+      "action": "Add proposed source nist-si-incident-readiness-2026, one evidence/recovery selected section and one development.",
+      "publicationDate": "2026-10-16",
+      "version": "October2026 Version 1.0",
+      "status": "Voluntary technical practices",
+      "detailAvailability": "full-public-text",
+      "legalEffect": "informational",
+      "summary": "NIST CAISSI, NSA SISC and CISA set out ten voluntary practices for incident readiness and response during training and evaluation of highly capable agents. The guidance distinguishes significant uninstructed control actions from adversarially instructed activity; it highlights independent evidence, containment and human recovery decisions. Voluntary reports do not replace existing legal reporting duties.",
+      "selectedSection": {
+        "locator": "PDF pages6–9, detection/response/recovery practices; introduction for scope and definition",
+        "summary": "Preserve evidence independently of the agent, protect monitoring/logs, validate containment before resumption and retain human authority over recovery. These are recommended practices, not evidence that a deployed system is effective."
+      },
+      "sourceQuestions": {
+        "board": "Who can stop agent training or evaluation and authorise recovery after a control incident?",
+        "executive": "Can we preserve independent evidence and contain an agent without relying on its own account of events?",
+        "regulator": "How are uninstructed control incidents distinguished from adversarially instructed actions and existing reportable incidents?",
+        "assurance": "What independent logs and containment tests would support a human decision to resume operation?"
+      },
+      "selectedSectionQuestions": {
+        "board": "Who owns the decision that containment evidence is sufficient to resume an agent experiment?",
+        "executive": "Can independent monitors and protected logs survive the actions being investigated?",
+        "regulator": "What criteria distinguish safe containment from an agent merely appearing to stop?",
+        "assurance": "Can an independent reviewer reconstruct the event without relying solely on agent-generated logs?"
+      },
+      "developmentQuestions": {
+        "board": "Do these voluntary practices reveal a gap in our oversight of highly capable agent experiments?",
+        "executive": "Which training or evaluation workflow should we compare with the new practices first?",
+        "regulator": "How will we distinguish voluntary control-incident reporting from existing notification duties?",
+        "assurance": "What would need to be tested before using these recommendations as assurance criteria?"
+      },
+      "affectedConcepts": [
+        "incident-response",
+        "human-oversight",
+        "auditability",
+        "evaluation"
+      ],
+      "riskThemes": [
+        "loss of oversight",
+        "compromised evidence",
+        "unsafe resumption"
+      ],
+      "controlThemes": [
+        "independent monitoring",
+        "tamper-resistant logs",
+        "containment",
+        "human recovery approval"
+      ],
+      "mappings": "No automatic relation/crosswalk. Existing SP 800-218A is contextual only; no control effectiveness asserted."
+    },
+    {
+      "candidateId": "mit-mitigations-metadata-20261116",
+      "action": "Update existing source metadata/overview; mark older2025selected draft historical. No new timeline event from unknown exact release day.",
+      "publicationDate": null,
+      "datePrecision": "Report November2026 only; workbook snapshot8 October 2026; original2025source publication retained separately.",
+      "summary": "The expanded MIT repository contains2,206unique mitigation records from47source frameworks, organised by mitigation domain and instrument with additional coding taxonomies. Identifier counts and foreign keys were checked; individual coding, full methods and effectiveness were not validated.",
+      "selectedSectionQuestions": {
+        "board": "Which mitigation choices have supporting evidence for our context rather than merely appearing in a repository?",
+        "executive": "How will we distinguish the expanded repository metadata from our currently curated control model?",
+        "regulator": "Can the organisation trace a selected mitigation to its source, context and evidence limits?",
+        "assurance": "Which coding and effectiveness assumptions would need checking before a repository entry informs an assurance criterion?"
+      },
+      "questions": "Retain existing source prompts; if replacing the selected overview, use the four prompts above.",
+      "affectedConcepts": [
+        "risk-management",
+        "evidence-quality",
+        "provenance"
+      ],
+      "riskThemes": [
+        "misinterpreting catalogue inclusion as effectiveness evidence"
+      ],
+      "controlThemes": [
+        "source traceability",
+        "contextual evaluation"
+      ],
+      "mappings": "No automatic24-control-spine migration; no changes to1,511Atlas risk rows. Underlying full-source backlog remains open."
+    },
+    {
+      "candidateId": "cps230-notification-precision-20261116",
+      "action": "Narrow wording correction to req-cps230-incidents-near-misses and its selected source synopsis; preserve original requirement applicability date.",
+      "summary": "Notify APRA as soon as possible, and no later than72hours after awareness of an operational-risk incident determined likely to materially affect finances or critical operations. Separately, an outside-tolerance critical-operation disruption triggers notification as soon as possible and no later than24hours. Preserve the standard’s CPS234 notification exception and other exact qualifications.",
+      "questions": {
+        "board": "Can accountable leaders act promptly on material incidents without treating the outer reporting limit as a waiting period?",
+        "executive": "Which procedure distinguishes material operational incidents from critical-operation disruptions outside tolerance?",
+        "regulator": "What evidence establishes awareness, materiality, tolerance breach and the timing of each notification?",
+        "assurance": "Do incident records show prompt escalation and the correct 72-hour or24-hour trigger, including applicable exceptions?"
+      },
+      "affectedConcepts": [
+        "incident-response",
+        "accountability",
+        "operational-resilience"
+      ],
+      "riskThemes": [
+        "delayed reporting",
+        "wrong trigger"
+      ],
+      "controlThemes": [
+        "escalation",
+        "notification timing evidence"
+      ],
+      "mappings": "No new duties, applicability conclusion, risk score or effectiveness claim."
+    },
+    {
+      "candidateId": "asd-ai-attacks-canonical-20261116",
+      "action": "Replace redirected URL on existing source, selected overview and development only.",
+      "canonicalUrl": "https://www.cyber.gov.au/publication/defending-against-ai-enabled-cyber-attacks-guidance-for-government-critical-infrastructure-and-large-enterprises",
+      "publicationDate": "2026-07-06",
+      "questions": "Preserve all existing original prompts.",
+      "mappings": "Preserve IDs, dates, summaries and mappings. No fresh November event."
+    }
+  ],
+  "globalLimits": "All role questions and themes are Atlas interpretations. No compliance, applicability, effectiveness or assurance conclusions. Exact UI/source-field implementation and question coverage must be revalidated when approved. No incident/use-case admission."
+}
