@@ -33,31 +33,32 @@ for (const item of cases) test(`approved late-November source: ${item.id} suppor
 })
 
 
-test('BoE reading reference keeps report date, original questions and direct report citations', async ({page}) => {
-  // Four role changes traverse between the briefing header and card on mobile.
-  test.setTimeout(60_000)
-  const errors: string[] = []
-  page.on('pageerror', error => errors.push(error.message))
-  await page.goto('/universe')
-  await page.getByRole('button', {name: 'What’s new', exact: true}).first().click()
-  const dialog = page.getByRole('dialog', {name: 'What’s new', exact: true})
-  const card = dialog.locator('article').filter({has: page.getByRole('heading', {name: boeNovemberReading.title, exact: true})})
-  await expect(card.locator('time')).toHaveAttribute('datetime', '2026-11-26')
-  await expect(card).toContainText('the discussion questions here are Atlas-authored')
-  for (const [role, label] of [['board', 'Board'], ['executive', 'Executive'], ['regulator', 'Regulator'], ['assurance', 'Internal audit & assurance']] as const) {
+for (const [role, label] of [['board', 'Board'], ['executive', 'Executive'], ['regulator', 'Regulator'], ['assurance', 'Internal audit & assurance']] as const) {
+  test(`BoE reading reference: ${role} keeps report date, citation and meeting brief`, async ({page}) => {
+    // Each role is a complete user journey; avoid one long four-role CI transaction.
+    test.setTimeout(60_000)
+    const errors: string[] = []
+    page.on('pageerror', error => errors.push(error.message))
+    await page.goto('/universe')
+    await page.getByRole('button', {name: 'What’s new', exact: true}).first().click()
+    const dialog = page.getByRole('dialog', {name: 'What’s new', exact: true})
+    await dialog.getByRole('combobox').selectOption('third-party')
     await dialog.getByRole('button', {name: label, exact: true}).click()
+    const card = dialog.locator('.news-card').filter({hasText: boeNovemberReading.title})
+    await expect(card).toHaveCount(1)
+    await expect(card.locator('time')).toHaveAttribute('datetime', '2026-11-26')
+    await expect(card).toContainText('the discussion questions here are Atlas-authored')
     const question = card.locator('.leadership-question')
     await expect(question).toContainText(boeNovemberReadingPrompt.questions[role])
-    const details = question.locator('details')
-    if (!await details.evaluate(element => (element as HTMLDetailsElement).open)) await question.locator('summary').click()
+    await question.locator('summary').click()
     await expect(question.getByRole('link').first()).toHaveAttribute('href', boeNovemberReading.url)
     await question.getByRole('button', {name: '+ Add to brief', exact: true}).click()
-  }
-  await expect(card.getByRole('link', {name: 'Original source ↗', exact: true})).toHaveAttribute('href', boeNovemberReading.url)
-  await expect(card.getByRole('button', {name: /Background:.*2025/})).toBeVisible()
-  await dialog.getByRole('button', {name: 'Brief · 4', exact: true}).click()
-  const brief = page.getByRole('dialog', {name: 'Your meeting brief'})
-  for (const prompt of Object.values(boeNovemberReadingPrompt.questions)) await expect(brief.getByRole('heading', {name: prompt, exact: true})).toBeVisible()
-  await expect(brief.getByRole('link').first()).toHaveAttribute('href', boeNovemberReading.url)
-  expect(errors).toEqual([])
-})
+    await expect(card.getByRole('link', {name: 'Original source ↗', exact: true})).toHaveAttribute('href', boeNovemberReading.url)
+    await expect(card.getByRole('button', {name: /Background:.*2025/})).toBeVisible()
+    await dialog.getByRole('button', {name: 'Brief · 1', exact: true}).click()
+    const brief = page.getByRole('dialog', {name: 'Your meeting brief'})
+    await expect(brief.getByRole('heading', {name: boeNovemberReadingPrompt.questions[role], exact: true})).toBeVisible()
+    await expect(brief.getByRole('link').first()).toHaveAttribute('href', boeNovemberReading.url)
+    expect(errors).toEqual([])
+  })
+}

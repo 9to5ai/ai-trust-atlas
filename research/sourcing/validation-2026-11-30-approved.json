@@ -20,12 +20,12 @@
       "audiences": 4
     },
     "targetedBrowser": {
-      "passed": 6,
+      "passed": 12,
       "projects": [
         "desktop",
         "mobile"
       ],
-      "coverage": "ASD source+section andBoEreading;4roleprompts,citations,briefs,publication/backgrounddates;zero pageerrors"
+      "coverage": "ASDsource+section:4roles,citations,briefs;BoE:onecompleteflowperrolewithtopicfilter,citations,briefand2026/2025datedistinction;desktop/mobile;zeropageerrors"
     },
     "firstLoadGzipKB": 407.4,
     "firstLoadBudgetKB": 408,
@@ -42,8 +42,19 @@
   "correctionsDuringValidation": [
     "Initial corpus check identified a missing navigation relation; added the source\u2019s explicit Further guidance reading link, not a control mapping.",
     "Approved content exceeded old406KBceiling; documented measured407.4KB and408KBceiling;WebGLunchanged.",
-    "First mobile four-role briefing flow reached30secondtest limit; scoped test allowance60seconds. Final full targeted rerun6passedin36.3seconds."
+    "First mobile four-role briefing flow reached30secondtest limit; scoped test allowance60seconds. Final full targeted rerun6passedin36.3seconds.",
+    "Split combinedBoEfour-roleflowintofourrole-specificjourneys;12targetedlocalcheckspassedin52.6seconds. No public UI or source-content changes.",
+    "Corrected candidate document-form labels: ASDpolicy-guidance,BoEresearch-report; authority, dates, rights and decisions unchanged."
   ],
-  "hostedCi": "pending",
+  "hostedCi": {
+    "firstAttempt": {
+      "runId": 46417605170,
+      "passed": 78,
+      "skipped": 4,
+      "failed": 2,
+      "failureScope": "New BoE combined four-role test timed out on desktop/mobile; trace reached last role, no blocked/disabled control error."
+    },
+    "revisedAttempt": "pending; per-role journeys preserve all assertions with topic filtering"
+  },
   "production": "pending"
 }

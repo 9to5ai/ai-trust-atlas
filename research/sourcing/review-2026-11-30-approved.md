@@ -10,3 +10,5 @@ Primary evidence: https://www.cyber.gov.au/publication/securing-ai-testing-envir
 Publication does not certify the monitoring run. Original inventory and pending dates remain unchanged;121checks are unreviewed,93pending over30days. No discovery-register dates advanced. Validation and live release evidence are recorded separately when completed.
 
 Navigation: the new ASD guide explicitly points to Agentic AI harnesses under Further guidance. An explicit, cited reading relation connects those records; this is not a new control mapping. The approved content adds about1.5KB gzip; first-load budget is408KB, WebGL remains190KB.
+
+CI follow-up: first full browser run passed78tests and skipped4, with two new BoE multi-role test timeouts. The trace reached the final audience, without a blocked/disabled control error. Split that combined transaction into one complete topic-filtered journey per role, preserving dates, original prompts, direct citations and meeting briefs. All12targeted desktop/mobile checks then passed locally. No public UI/source-content changes. Candidate document forms corrected to policy-guidance/research-report; gates and dates unchanged.
