@@ -3655,5 +3655,98 @@
     "publicationApproval": "pending; proposal only",
     "weightedAttentionScore": 72.5,
     "recordFinalizedOn": "2026-11-25"
+  },
+  {
+    "id": "asd-testing-containment-20261130",
+    "title": "ASD: Securing AI testing environments",
+    "url": "https://www.cyber.gov.au/publication/securing-ai-testing-environments",
+    "discovered": "2026-11-30",
+    "eventKey": "asd-testing-containment",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing institution within the specified remit; no inference of applicability, compliance, effectiveness or assurance.",
+    "scope": "Entire substantive HTML guidance: purpose/audience, principles, setup, pre-test verification, runtime monitoring, post-test response and reduced-safeguard testing. PDF and cited incident reports not independently reviewed. Covers cyber-capability testing; expressly excludes securing production environments.",
+    "publicationDate": "2026-11-12",
+    "dateBasis": "Official original publication date, distinct from discovery/review/addition dates.",
+    "reviewed": "2026-11-30",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "full-text",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 3,
+      "contribution": 3
+    },
+    "scoreReasons": {
+      "authority": "ASD authors the national cyber-security guidance being described.",
+      "relevance": "Directly relevant to authorising, operating and independently reviewing higher-risk agent evaluations.",
+      "impact": "Enforced rate/concurrency limits and independently timed containment checks change evaluation design choices.",
+      "contribution": "Dedicated testing lifecycle and containment evidence add lasting detail beyond existing harness and incident-readiness summaries."
+    },
+    "weightedAttentionScore": 90.0,
+    "relevantBindingChange": false,
+    "decision": "include",
+    "reason": "ASD website own text CC BY4.0; attribute ASD, title/link and © Commonwealth of Australia2026; label Atlas adaptation. Exclude logos, coat of arms, graphics and third-party incident accounts. Original questions only; no assurance or legal-duty inference.",
+    "rightsScope": "ASD website own text CC BY4.0; attribute ASD, title/link and © Commonwealth of Australia2026; label Atlas adaptation. Exclude logos, coat of arms, graphics and third-party incident accounts. Original questions only; no assurance or legal-duty inference.",
+    "linkedSourceIds": [
+      "asd-agentic-harnesses",
+      "nist-si-incident-readiness-2026"
+    ],
+    "publicationApproval": "User: go ahead and merge — 30 November 2026; only the two reviewed ready proposals.",
+    "evidenceUrls": [
+      "https://www.cyber.gov.au/publication/securing-ai-testing-environments",
+      "https://www.cyber.gov.au/copyright"
+    ]
+  },
+  {
+    "id": "boe-fsr-reading-20261130",
+    "title": "Bank of England November2026 Financial Stability Report: reading reference",
+    "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+    "discovered": "2026-11-30",
+    "eventKey": "boe-fsr-reading",
+    "sourceType": "research-database",
+    "authorityNote": "Original issuing institution within the specified remit; no inference of applicability, compliance, effectiveness or assurance.",
+    "scope": "Report summary and complete sections5.1–5.2 substantively read. Remainder, annexes, surveys, third-party quantitative claims and underlying linked consultations not fully reviewed. Admission limited to ordinary bibliographic link and independently authored Atlas prompts; no report adaptation.",
+    "publicationDate": "2026-11-26",
+    "dateBasis": "Official original publication date, distinct from discovery/review/addition dates.",
+    "reviewed": "2026-11-30",
+    "reviewer": "Codex / AI Trust Atlas",
+    "reviewDepth": "overview",
+    "gates": {
+      "provenance": true,
+      "evidence": true,
+      "rights": true,
+      "scopeAndStatus": true
+    },
+    "scores": {
+      "authority": 4,
+      "relevance": 4,
+      "impact": 2,
+      "contribution": 2
+    },
+    "scoreReasons": {
+      "authority": "Bank of England publishes its own financial stability assessment.",
+      "relevance": "System-wide resilience and shared AI dependencies concern all four Atlas audiences.",
+      "impact": "Reading reference supports review planning; no new duty or direct operational prescription admitted.",
+      "contribution": "New dated report adds a current reading route, while overlapping risk themes remain in existing reference."
+    },
+    "weightedAttentionScore": 80.0,
+    "relevantBindingChange": false,
+    "decision": "development-only",
+    "reason": "Bank legal terms expressly allow fair/legal ordinary links. Admit only title, publisher, original date, link and original Atlas discussion prompts. No adapted report synopsis, quotations, figures, tables, survey statistics, source-text storage in published Atlas or implied endorsement. General reproduction permission not established.",
+    "rightsScope": "Bank legal terms expressly allow fair/legal ordinary links. Admit only title, publisher, original date, link and original Atlas discussion prompts. No adapted report synopsis, quotations, figures, tables, survey statistics, source-text storage in published Atlas or implied endorsement. General reproduction permission not established.",
+    "linkedSourceIds": [
+      "boe-fsif-ai"
+    ],
+    "publicationApproval": "User: go ahead and merge — 30 November 2026; only the two reviewed ready proposals.",
+    "evidenceUrls": [
+      "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "https://www.bankofengland.co.uk/legal"
+    ]
   }
 ]

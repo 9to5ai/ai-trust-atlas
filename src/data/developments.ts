@@ -1,3 +1,4 @@
+import { boeNovemberReading } from './lateNovemberSources'
 import { novemberDevelopments } from './novemberSourceRefresh'
 import { auFrontierDevelopment } from './auFrontierProtections'
 import { rbnzFrontierDevelopment } from './rbnzFrontierCyber'
@@ -9,6 +10,7 @@ export type Development = {
 export const briefingReview = '2026-09-08'
 // Publication dates govern the external feed. Reviews and additions never refresh an item's age.
 export const developments: Development[] = [
+  boeNovemberReading,
   ...novemberDevelopments,
   auFrontierDevelopment,
   rbnzFrontierDevelopment,

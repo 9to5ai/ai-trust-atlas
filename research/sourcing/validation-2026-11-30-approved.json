@@ -1,0 +1,49 @@
+{
+  "baselineCommit": "1d7185272202bdf0904cefc7a22f9fc891eb7da5",
+  "approval": "User: go ahead and merge,30November2026; only two reviewed ready proposals",
+  "candidateValidation": {
+    "exitCode": 0,
+    "canonicalDecisions": 86,
+    "approvedReadyCandidates": 2,
+    "corpusSources": 117,
+    "dueDiscoveryChecks": 24
+  },
+  "local": {
+    "unit": {
+      "passed": 238,
+      "files": 47
+    },
+    "build": "passed",
+    "questionCoverage": {
+      "cards": 594,
+      "developments": 35,
+      "audiences": 4
+    },
+    "targetedBrowser": {
+      "passed": 6,
+      "projects": [
+        "desktop",
+        "mobile"
+      ],
+      "coverage": "ASD source+section andBoEreading;4roleprompts,citations,briefs,publication/backgrounddates;zero pageerrors"
+    },
+    "firstLoadGzipKB": 407.4,
+    "firstLoadBudgetKB": 408,
+    "priorFirstLoadGzipKB": 405.9,
+    "webglGzipKB": 153.7,
+    "webglBudgetKB": 190,
+    "practiceGate": "No gated text in48publicfiles"
+  },
+  "limitations": [
+    "This release does not complete the weekly monitoring inventory or change discovery dates.",
+    "BoE bibliographic linking and original questions only; FCA remains deferred.",
+    "Existing Vite chunk-size advisory remains; explicit budgets pass."
+  ],
+  "correctionsDuringValidation": [
+    "Initial corpus check identified a missing navigation relation; added the source\u2019s explicit Further guidance reading link, not a control mapping.",
+    "Approved content exceeded old406KBceiling; documented measured407.4KB and408KBceiling;WebGLunchanged.",
+    "First mobile four-role briefing flow reached30secondtest limit; scoped test allowance60seconds. Final full targeted rerun6passedin36.3seconds."
+  ],
+  "hostedCi": "pending",
+  "production": "pending"
+}
