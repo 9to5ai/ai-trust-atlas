@@ -24,8 +24,10 @@ const webgl = readdirSync(join(dist, 'assets')).filter((file) => file.startsWith
 // approximately 399.5 KB gzip (about 1.6 KB above the 397.9 KB baseline).
 // 25 November: two approved incident cards and audience prompts, measured 400.9 KB gzip.
 // 29 November: nine approved source/development updates and role prompts; measured 405.9 KB gzip.
+// 30 November: approved ASD source/section and BoE reading reference with twelve role prompts.
+// Initial measurement 407.2 KB gzip; explicit harness reading link included in the final build.
 // Content growth only; WebGL budget unchanged. Keep the first-load ceiling at the next whole KB.
-const budgets = { firstLoad: 406 * 1024, webgl: 190 * 1024 }
+const budgets = { firstLoad: 408 * 1024, webgl: 190 * 1024 }
 console.log(`First load: ${kb(firstLoad)} gzip across ${initial.length} files (budget ${kb(budgets.firstLoad)}). WebGL universe: ${kb(webgl)} (budget ${kb(budgets.webgl)}).`)
 if (firstLoad > budgets.firstLoad || webgl > budgets.webgl) { console.error('Bundle budget exceeded.'); process.exit(1) }
 

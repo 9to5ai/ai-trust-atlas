@@ -1,3 +1,4 @@
+import { asdTestingSourceQuestions, asdTestingSectionQuestions } from './lateNovemberSources'
 import { novemberSourceQuestions, novemberSectionQuestions } from './novemberSourceRefresh'
 import { AU_FRONTIER_ID, auFrontierSourceQuestions, auFrontierSectionQuestions } from './auFrontierProtections'
 import { csiroOversightSourceQuestions, csiroOversightReadingQuestions, enisaLayerQuestions } from './csiroScalableOversight'
@@ -85,7 +86,7 @@ const authoredSourceQuestions: Record<string, Record<CoreAudience, string>> = {
 
 export const riskQuestions = withAssurance(authoredRiskQuestions, assuranceRiskQuestions)
 export const controlQuestions = withAssurance(authoredControlQuestions, assuranceControlQuestions)
-export const sourceQuestions: Record<string, RoleQuestions> = { [AU_FRONTIER_ID]: auFrontierSourceQuestions, ...withAssurance(authoredSourceQuestions, assuranceSourceQuestions), [RBNZ_FRONTIER_ID]: rbnzFrontierSourceQuestions, [TURING_AGENTIC_ID]: turingAgenticSourceQuestions, 'au-csiro-epistemic-oversight': csiroOversightSourceQuestions, ...novemberSourceQuestions }
+export const sourceQuestions: Record<string, RoleQuestions> = { 'asd-ai-testing-environments': asdTestingSourceQuestions, [AU_FRONTIER_ID]: auFrontierSourceQuestions, ...withAssurance(authoredSourceQuestions, assuranceSourceQuestions), [RBNZ_FRONTIER_ID]: rbnzFrontierSourceQuestions, [TURING_AGENTIC_ID]: turingAgenticSourceQuestions, 'au-csiro-epistemic-oversight': csiroOversightSourceQuestions, ...novemberSourceQuestions }
 
 // Original questions for the approved, selected source sections only.
 const authoredProvisionQuestions: Record<string, Record<CoreAudience, string>> = {
@@ -100,4 +101,4 @@ const authoredProvisionQuestions: Record<string, Record<CoreAudience, string>> =
     "regulator": "How is privilege separation maintained independently of model-visible policy instructions?"
   }
 }
-export const provisionQuestions: Record<string, RoleQuestions> = { 'au-frontier-proposed-protections': auFrontierSectionQuestions, ...withAssurance(authoredProvisionQuestions, assuranceProvisionQuestions), ...rbnzFrontierProvisionQuestions, 'turing-agentic-reading': turingAgenticReadingQuestions, 'csiro-oversight-reading': csiroOversightReadingQuestions, 'enisa-ai-layers': enisaLayerQuestions, ...novemberSectionQuestions }
+export const provisionQuestions: Record<string, RoleQuestions> = { 'asd-testing-lifecycle': asdTestingSectionQuestions, 'au-frontier-proposed-protections': auFrontierSectionQuestions, ...withAssurance(authoredProvisionQuestions, assuranceProvisionQuestions), ...rbnzFrontierProvisionQuestions, 'turing-agentic-reading': turingAgenticReadingQuestions, 'csiro-oversight-reading': csiroOversightReadingQuestions, 'enisa-ai-layers': enisaLayerQuestions, ...novemberSectionQuestions }

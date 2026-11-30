@@ -1,3 +1,4 @@
+import { asdTestingHarnessRelation } from './lateNovemberSources'
 import { novemberIncidentContextRelation } from './novemberSourceRefresh'
 import { auFrontierPlanRelation } from './auFrontierProtections'
 import { csiroTuringRelation } from './csiroScalableOversight'
@@ -10,6 +11,7 @@ import type { InstrumentRelation } from '../types'
 import { expandedRelations } from './expandedRelations'
 
 const coreRelations: InstrumentRelation[] = [
+  asdTestingHarnessRelation,
   novemberIncidentContextRelation,
   auFrontierPlanRelation,
   csiroTuringRelation,

@@ -1,0 +1,15 @@
+{
+  "approvedOn": "2026-11-30",
+  "approvalText": "go ahead and merge",
+  "approvedCandidateIds": [
+    "asd-testing-containment-20261130",
+    "boe-fsr-reading-20261130"
+  ],
+  "excluded": [
+    "fca-agentic-rights-20261130",
+    "all other deferred/unreviewed monitoring items"
+  ],
+  "baselineCommit": "1d7185272202bdf0904cefc7a22f9fc891eb7da5",
+  "coverage": "Weekly run remains INCOMPLETE:121not reviewed,93over30days, oldest10September. This approval does not close coverage or advance discovery dates.",
+  "scope": "One ASD source/selected section with8role prompts; one BoE link-only reading development with4role prompts. No formal requirement/control mappings."
+}

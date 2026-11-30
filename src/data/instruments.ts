@@ -1,3 +1,4 @@
+import { asdTestingSource } from './lateNovemberSources'
 import { novemberIncidentSource, novemberSections } from './novemberSourceRefresh'
 import { auFrontierSource } from './auFrontierProtections'
 import { csiroOversightSource } from './csiroScalableOversight'
@@ -151,6 +152,7 @@ const coreInstruments: SourceRecord[] = [
 ]
 
 const sourceRecords: SourceRecord[] = [
+  asdTestingSource,
   novemberIncidentSource,
   auFrontierSource,
   csiroOversightSource,
